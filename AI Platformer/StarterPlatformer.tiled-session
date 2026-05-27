@@ -1,0 +1,45 @@
+{
+    "activeFile": "StarterPlatformer/assets/platformer-level-1.tmx",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1.69
+        },
+        "StarterPlatformer/assets/platformer-level-1.tmx": {
+            "expandedObjectLayers": [
+                3
+            ],
+            "scale": 0.99,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 349.4949494949495,
+                "y": 205.55555555555557
+            }
+        },
+        "StarterPlatformer/assets/platformer-level-1.tmx#kenny_tilemap_packed": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1.69
+        }
+    },
+    "last.exportedFilePath": "/Users/nicky/Repos/Platformer/StarterPlatformer/assets",
+    "last.imagePath": "/Users/nicky/Repos/Platformer/StarterPlatformer/assets",
+    "map.lastUsedExportFilter": "All Files (*)",
+    "map.tileHeight": 18,
+    "map.tileWidth": 18,
+    "map.width": 80,
+    "openFiles": [
+        "StarterPlatformer/assets/platformer-level-1.tmx"
+    ],
+    "project": "StarterPlatformer.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "StarterPlatformer/assets/platformer-level-1.tmx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 18,
+        "width": 18
+    }
+}
